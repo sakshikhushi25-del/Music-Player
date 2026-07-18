@@ -1,0 +1,10 @@
+.home {
+  width: 90%;
+  margin: 30px auto;
+}
+.home h1 {
+  margin-bottom: 20px;
+}
+.favorite-count {
+  margin-bottom: 20px 0;
+}
